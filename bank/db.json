@@ -1,6 +1,17 @@
 {
   "accounts": [
-    { "id": "1", "accountNumber": "1234-5678", "accountHolder": "Mart", "balance": 100 },
-    { "id": "2", "accountNumber": "9876-5432", "accountHolder": "Fronje", "balance": 100 }
-  ]
+    {
+      "id": "1",
+      "accountNumber": "test-1234",
+      "accountHolder": "Test Mann",
+      "balance": 999180
+    },
+    {
+      "id": "2",
+      "accountNumber": "9876-5432",
+      "accountHolder": "Fronje",
+      "balance": 100
+    }
+  ],
+  "$schema": "./node_modules/json-server/schema.json"
 }
